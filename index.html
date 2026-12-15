@@ -431,6 +431,89 @@ body.ldrag,body.ldrag *{cursor:grabbing!important;user-select:none!important}
 .impmap div{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);gap:6px}
 .hwli .memo{margin-top:4px;padding:4px 8px;font-size:12px}
 .attadd{gap:6px;padding-top:4px}
+
+/* ===== ページ（タブ）・ページの型 ===== */
+.tabbar{display:flex;gap:2px;padding:0 16px;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin}
+.tabbar .tbtn{flex:none;border:0;background:none;padding:10px 12px;font-size:13px;color:var(--muted);font-weight:500;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tabbar .tbtn:hover{color:var(--fg)}
+.tabbar .tbtn.on{color:var(--fg);font-weight:700;border-bottom-color:var(--gold)}
+.tabbar .tbtn.add{color:var(--gold-ink);font-weight:700}
+.tile.add{border-style:dashed;color:var(--gold-ink)}
+.tabrow .mv{display:inline-flex;gap:2px}
+.iconbtn.sm{width:28px;height:28px;font-size:11px;border-radius:6px}
+.iconbtn:disabled{opacity:.35;cursor:default}
+.tabrow input.cell.box{flex:1;min-width:120px}
+.tplgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.app.m .tplgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tpl{display:flex;flex-direction:column;gap:4px;text-align:left;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer;min-height:104px}
+.tpl:hover{border-color:var(--ink)}
+.tpl.on{border:2px solid var(--gold);box-shadow:0 0 0 3px var(--gold-soft);padding:9px}
+.tpl b{font-size:13px}.tpl .sub{font-size:11px}
+.thumb{display:grid;gap:4px;background:#F7F7F3;border-radius:6px;padding:8px;height:52px;align-content:center;grid-template-columns:repeat(10,minmax(0,1fr))}
+.thumb i{display:block;height:6px;border-radius:3px;background:#E3E2DB}
+.thumb .tb.w3{grid-column:span 3;background:#C9C7BD}.thumb .tb.w5{grid-column:span 5}.thumb .tb.w7{grid-column:span 7}.thumb .tb.w8{grid-column:span 8}.thumb .tb.w9{grid-column:span 9}.thumb .tb.w10{grid-column:span 10}
+.thumb .d{background:#22272C!important}.thumb .g{background:var(--gold)!important}.thumb .ok{background:#17704A!important}.thumb .w{background:#F3D28A!important}
+.thumb.t-days,.thumb.t-idea,.thumb.t-calc,.thumb.t-table{grid-template-columns:repeat(4,minmax(0,1fr))}
+.thumb.t-idea,.thumb.t-calc,.thumb.t-table{grid-template-columns:repeat(3,minmax(0,1fr))}
+.thumb .tc{height:30px;border-radius:4px}.thumb .tq{height:12px;border-radius:3px}
+.thumb.t-mile{position:relative;display:flex;align-items:center;justify-content:space-around}
+.thumb .tl{position:absolute;left:10px;right:10px;top:50%;height:2px!important;background:#C9C7BD!important}
+.thumb .td{position:relative;width:12px;height:12px!important;border-radius:6px!important;background:#fff!important;border:2px solid #C9C7BD}
+.thumb .td.ok,.thumb .td.g{border-color:transparent}
+.thumb.t-issue{grid-template-columns:24px 1fr;align-items:center}.thumb .tp{height:8px;border-radius:4px}.thumb .tp.w{background:#FFEFC9!important}.thumb .tp.ok{background:#E1F3E9!important}.thumb.t-issue .tb{grid-column:auto}
+.tplpick{flex-direction:row;flex-wrap:wrap;gap:16px;align-items:flex-start;background:#FBFBF8}
+.tplpick .grow{display:flex;flex-direction:column;gap:4px;flex:1 1 240px;min-width:0}
+.radios{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13px}
+.radios label{display:flex;gap:6px;align-items:center}
+.pgcols{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.pgcols > *{flex:1 1 320px;min-width:0}
+.pgcols > .panel:first-child{flex:999 1 520px}
+.kv{display:flex;flex-direction:column}
+.kvrow{display:grid;grid-template-columns:minmax(110px,170px) minmax(0,1fr);gap:14px;padding:9px 0;border-top:1px solid #ECECE6}
+.kvrow.one{grid-template-columns:minmax(0,1fr)}
+.app.m .kvrow{grid-template-columns:minmax(0,1fr);gap:2px}
+.kvrow .k{font-size:12px;font-weight:700;color:var(--muted)}
+.kvrow .star{color:var(--gold);margin-right:4px}
+.pre{white-space:pre-line}
+.pgt{width:100%;border-collapse:separate;border-spacing:0}
+.pgt th,.pgt td{padding:9px 12px;border-top:1px solid #ECECE6;text-align:left;vertical-align:top;font-size:13px}
+.pgt thead th{background:var(--surface2);color:var(--muted);font-size:12px;border-top:0}
+.pgt tbody th{font-weight:500;font-size:14px}
+.pgt .num{text-align:right;font-variant-numeric:tabular-nums}
+.pgt tr.sum th,.pgt tr.sum td{background:#F7F7F3;font-weight:700;border-top:1px solid var(--line)}
+.pgt tfoot th,.pgt tfoot td{background:var(--ink);color:var(--on-ink);font-weight:700;font-size:15px}
+.pgt tfoot td:not(.num){font-size:12px;font-weight:500;color:#E9E9E3}
+.pgt .over{background:var(--warn-soft);color:var(--warn);font-weight:700;padding:1px 8px;border-radius:6px}
+.stat small{font-size:13px;font-weight:500}
+.daygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.dayc{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.dayc .theme{font-size:21px;font-weight:700}
+.pgul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:2px;font-size:13px}
+.mstl{gap:0;position:relative}
+.msrow{display:grid;grid-template-columns:18px minmax(100px,170px) minmax(0,1fr) auto;gap:12px;align-items:center;padding:7px 0;border-top:1px solid #F1F0EA}
+.app.m .msrow{grid-template-columns:18px minmax(0,1fr) auto}.app.m .msrow .when{grid-column:2}.app.m .msrow .what{grid-column:2/4}
+.msrow .dot{width:12px;height:12px;border-radius:6px;border:2px solid #9A9C9E;background:#fff;justify-self:center}
+.msrow .dot.full.p-ok{background:#17704A;border-color:#17704A}.msrow .dot.full.p-warn{background:var(--gold);border-color:var(--gold)}
+.msrow .when{font-size:13px;color:#33383D}.msrow .what{font-size:14px}
+.msrow select{width:auto}
+.today{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--bad);padding:4px 0}
+.today i{width:14px;height:14px;border-radius:7px;background:var(--bad);border:3px solid var(--bad-soft)}
+.list.issue .li{align-items:flex-start}
+.panel.dashed{border-style:dashed;background:#FBFBF8}
+.ideagrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.ideac{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.ideac h3{font-size:16px;line-height:1.45}.ideac p{margin:0;font-size:13px;color:#33383D}
+.ideac.on{border:2px solid var(--ok);box-shadow:0 0 0 3px var(--ok-soft);padding:13px}
+.ideac.off{opacity:.6}
+.btn.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.docv{padding:24px 28px;gap:10px}
+.docv h2{font-size:17px;margin-top:8px}.docv p{margin:0;font-size:14px;line-height:1.8}
+.pgchk{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+.pgchk .box{width:18px;height:18px;border:1.5px solid #9A9C9E;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex:none;margin-top:3px}
+.pgchk .box.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.toc{gap:6px}.toc a{font-size:13px}
+details.panel summary{cursor:pointer}
+.pjcard.ended{opacity:.85;text-align:left}
 /* ===== スマホ：細い一覧（押すと開く） ===== */
 .card.cmp{padding:7px 10px;gap:4px}
 .cmpline{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:36px}
@@ -454,13 +537,13 @@ body.ldrag,body.ldrag *{cursor:grabbing!important;user-select:none!important}
 /* ほかのサーバー（GitHub Pagesなど）にこのファイルを置くときだけ、下の '' の中に
    ウェブアプリのURL（https://script.google.com/macros/s/…/exec）を貼ってください */
 var API_URL_HOSTED = window.YPU_API || '';
-var APP_VERSION = '2026.12.14';   // サーバー（コード.gs）の APP_VERSION と同じにする
+var APP_VERSION = '2026.12.14.2';   // サーバー（コード.gs）の APP_VERSION と同じにする
 
 var PAGES = ['ホーム','ToDo','MTアジェンダ','集客アタック','メンバー表','アンケート分析','備品表','制作物・図面','資料','タイムテーブル','権限・連携'];
 var PAGE_VIEW = {'ToDo':'todo','MTアジェンダ':'mt','集客アタック':'attack','メンバー表':'members','アンケート分析':'analysis','備品表':'equip','制作物・図面':'works','資料':'docs','タイムテーブル':'timetable','権限・連携':'settings'};
-var VIEW_TITLE = {home:'ホーム',todo:'ToDo',mt:'MTアジェンダ',attack:'集客アタック',members:'メンバー表',analysis:'アンケート分析',equip:'備品表',works:'制作物・図面',docs:'資料',timetable:'タイムテーブル',settings:'権限・連携'};
-var PARTS = {home:['todo','atk','mt','mtitem','staff','mymemo'],todo:['todo','mem','staff'],mt:['mt','mtitem','mem','staff','todo'],attack:['atk','mem','staff'],members:['guest','staff','share'],equip:['equip'],works:['work'],docs:['doc'],timetable:['ttcfg','block','flow']};
-var ALL_PARTS = ['todo','atk','guest','staff','share','equip','work','doc','ttcfg','block','flow','mt','mtitem','mem','mymemo'];
+var VIEW_TITLE = {cp:'ページ',home:'ホーム',todo:'ToDo',mt:'MTアジェンダ',attack:'集客アタック',members:'メンバー表',analysis:'アンケート分析',equip:'備品表',works:'制作物・図面',docs:'資料',timetable:'タイムテーブル',settings:'権限・連携'};
+var PARTS = {cp:['tab','pg'],home:['tab','todo','atk','mt','mtitem','staff','mymemo'],todo:['todo','mem','staff'],mt:['mt','mtitem','mem','staff','todo'],attack:['atk','mem','staff'],members:['guest','staff','share'],equip:['equip'],works:['work'],docs:['doc'],timetable:['ttcfg','block','flow']};
+var ALL_PARTS = ['todo','atk','guest','staff','share','equip','work','doc','ttcfg','block','flow','mt','mtitem','mem','mymemo','tab','pg'];
 var POLL_MS = 30000;
 var CFG = document.getElementById('cfg');
 var cfgApi = CFG ? (CFG.getAttribute('data-api') || '') : '';
@@ -596,9 +679,13 @@ var FIELDS = {
   block:['s','e','c1','c2','text','st','fs'],
   flow:['s','item','who','place','note'],
   mt:['name','date','time','place','goals','att'],
-  mtitem:['mt','dept','mode','body','tt','prog','hw','hwDone','ord']
+  mtitem:['mt','dept','mode','body','tt','prog','hw','hwDone','ord'],
+  tab:['name','type','ord','show','cfg'],
+  pg:['page','ord','a','b','c','n','st','note','by','at']
 };
 var META = {
+  tab:{ label:'ページ', name:'name', cols:[], heads:{ name:'名前' } },
+  pg:{ label:'行', name:'a', cols:['a'], heads:{}, status:'', list:function(){ var c = pgColDef('st'); return c && c.choice ? c.choice.filter(Boolean) : []; } },
   mt:{ label:'MT', name:'name', dates:['date'], cols:['name','date','time','place'], heads:{name:'名前',date:'日付',time:'時刻',place:'場所'} },
   mtitem:{ label:'議題', name:'body', cols:['dept','body','prog','hw'], heads:{dept:'部署',body:'議題・詳細',prog:'進捗',hw:'次回までの宿題'} },
   todo:{ label:'ToDo', name:'sub', status:'status', who:'who', dates:['start','end'], list:function(){ return ['未着手','進行中','完了']; },
@@ -641,7 +728,8 @@ function newRow(key, init){
     work:{ status:'未着手', who:nm },
     doc:{ status:'未着手', who:nm, updated:todayStr() },
     block:{ st:'薄イエロー' },
-    mtitem:{ mode:'文章', hwDone:false }
+    mtitem:{ mode:'文章', hwDone:false },
+    tab:{ show:true }
   })[key] || {};
   return Object.assign(o, d, init || {});
 }
@@ -678,7 +766,8 @@ var BASE = {
   staff:['name','univ','grade','team','attend'],
   equip:['cat','name','qty','place','who','status','cost','area','ret','memo'],
   work:['type','name','who','status','due','#left','url','#links'],
-  flow:['s','#e','#dur','item','who','place','note']
+  flow:['s','#e','#dur','item','who','place','note'],
+  pg:function(){ var T = PG_T ? (PGT[PG_T.type] || PGT.table) : PGT.table; return T.cols.map(function(c){ return c.f; }); }
 };
 var BASE_HIDE = { atk:function(){ return S.atkKind === '学生' ? ['tel','mail'] : []; } };
 var W = {
@@ -697,8 +786,8 @@ var CHOICE_OF = {
   equip:{ cat:'備品区分', status:'備品ステータス' }, work:{ status:'制作物ステータス' }, doc:{ status:'資料状態' }
 };
 var TYPE_NAME = { text:'テキスト', num:'数字', date:'日付', choice:'選択肢', url:'リンク' };
-function cfgKey(key){ return key === 'atk' ? 'atk:' + S.atkKind : key; }
-function cfgLabel(key){ return ({ guest:'当日参加者', staff:'運営メンバー', flow:'簡易タイムテーブル' })[key] || (TABLE_PAGE[key] + (key === 'atk' ? '（' + kindLabel(S.atkKind) + '）' : '')); }
+function cfgKey(key){ return key === 'atk' ? 'atk:' + S.atkKind : key === 'pg' ? 'pg:' + realId(S.cpId) : key; }
+function cfgLabel(key){ if(key === 'pg') return '「' + (PG_T ? PG_T.name : 'ページ') + '」'; return ({ guest:'当日参加者', staff:'運営メンバー', flow:'簡易タイムテーブル' })[key] || (TABLE_PAGE[key] + (key === 'atk' ? '（' + kindLabel(S.atkKind) + '）' : '')); }
 function kindLabel(k){ return k === '学生' ? '学生集客' : k; }
 function kindUnit(k){ return k === '学生' ? '名' : k === '企業' ? '社' : '件'; }
 var TABLE_PAGE = { todo:'ToDo', atk:'集客アタック', guest:'メンバー表', staff:'メンバー表', equip:'備品表', work:'制作物・図面', flow:'タイムテーブル' };
@@ -724,6 +813,7 @@ function headText(key, f){ if(isX(f)){ var c = customOf(key, f); return c ? c.la
 function choiceList(key, f){
   if(isX(f)){ var c = customOf(key, f); return c && c.type === 'choice' ? (c.list || []) : null; }
   if(key === 'todo' && f === 'status') return ['未着手','進行中','完了'];
+  if(key === 'pg'){ var pc = pgColDef(f); return pc && pc.choice ? pc.choice : null; }
   var nm = (CHOICE_OF[key] || {})[f]; return nm ? choices(nm) : null;
 }
 function colWidth(key, f){ var s = (S.colW2[cfgKey(key)] || {})[f]; return s || (W[key] || {})[f] || (isX(f) ? 150 : 120); }
@@ -929,7 +1019,7 @@ function pump(){
   QRUN = true; updateStatus();
   var req;
   if(op.kind === 'save'){
-    var payload = op.items.map(function(it){ var o = fieldsOf(it); if(it.id) o.id = realId(it.id); return o; });
+    var payload = op.items.map(function(it){ var o = fieldsOf(it); if(it.id) o.id = realId(it.id); if(op.key === 'pg' && o.page) o.page = realId(o.page); return o; });
     req = call('saveRows', S.token, op.pj, op.key, payload, !op.dupCheck);
   } else {
     var ids = op.ids.map(realId).filter(function(id){ return id && !/^tmp/.test(id); });
@@ -1132,7 +1222,7 @@ window.addEventListener('beforeunload', function(e){ if(Q.length || QRUN || GQ.l
 function backTarget(){ if(GUEST || S.view === 'login' || S.view === 'top') return ''; return S.view === 'home' ? 'top' : 'home'; }
 function header(){
   var back = backTarget(), small = 'Y-PU', title = 'プロジェクト', inPj = !GUEST && S.view !== 'top' && S.view !== 'login' && !!S.data;
-  if(S.view !== 'top' && S.data){ small = S.data.project.name; title = VIEW_TITLE[S.view] || ''; }
+  if(S.view !== 'top' && S.data){ small = S.data.project.name; title = S.view === 'cp' ? ((curTab() || {}).name || 'ページ') : pgLabel(VIEW_TITLE[S.view] || ''); }
   var seg = '<div class="seg" role="group" aria-label="レイアウト">' + [['auto','自動'],['pc','PC'],['sp','スマホ']].map(function(x){ return '<button class="' + (S.layout===x[0]?'on':'') + '" data-act="layout" data-v="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
   var al = inPj ? alertList() : [], bc = inPj ? bellCount(al) : 0;
   return '<header class="top"><div class="ttl">' +
@@ -1142,6 +1232,7 @@ function header(){
     '<div class="st" id="st" role="status" aria-live="polite"></div>' +
     '<div class="right">' + (inPj ? '<button class="iconbtn bell' + (bc ? ' has' : '') + '" data-act="bell" aria-label="お知らせ' + (bc ? '（新しいもの' + bc + '件）' : '') + '" title="お知らせ">' + ICON_BELL + (bc ? '<span class="badge tab">' + (bc > 99 ? '99+' : bc) + '</span>' : '') + '</button>' : '') +
     (isM() ? '' : seg + '<span class="who">' + esc(me().name || '') + 'さん</span>') + (inPj && isM() ? '' : '<button class="btn sm" data-act="logout">ログアウト</button>') + '</div></header>' +
+    (inPj && !isM() ? tabBar() : '') +
     (inPj && S.drawer ? drawer() : '') + (inPj && S.bell ? bellPanel(al) : '');
 }
 function footer(){ return '<div class="foot" id="foot">' + footText() + '</div>'; }
@@ -1310,8 +1401,12 @@ function pjImpModal(){
   return h + '<p class="sub" style="margin:0">「' + esc(p.title) + '」</p><div class="impmap">' + p.parts.map(function(x){
       return '<div><span>' + esc(x.tab || '—') + '</span><span class="sub">→</span><b>' + esc(x.label) + '：' + x.n + '件' + (x.note ? '<small class="sub">（' + esc(x.note) + '）</small>' : '') + (x.skip ? '<small class="sub">　もうある ' + x.skip + '件は飛ばす</small>' : '') + '</b></div>';
     }).join('') + '</div>' +
-    '<p class="sub" style="margin:0">年が書いていない日付は、本番日に近い年にします。運営体制・アタックリストなど、中身が空のタブは入れません。</p>' +
-    '<div class="row spread"><button class="btn" data-act="closeOv">やめる</button><button class="btn pri" data-act="pjImpGo"' + (busy || !total ? ' disabled' : '') + '>' + (busy ? '<i class="spin"></i>取り込んでいます…' : (total ? total + '件を取り込む' : '入れるものがありません')) + '</button></div>';
+    ((p.others || []).length ? '<b class="sub">そのほかのタブ（チェックしたものは「自由な表」のページになります）</b><div class="impmap">' + p.others.map(function(o){
+      var on = (m.extra || []).indexOf(o.tab) >= 0;
+      return '<label class="row" style="gap:8px;flex-wrap:nowrap"><input type="checkbox" data-impx="' + esc(o.tab) + '"' + (on ? ' checked' : '') + '><span class="grow"><b>' + esc(o.tab) + '</b> <span class="sub">' + o.n + '行・' + o.cols + '列（' + esc(o.head.filter(String).join('、')) + '）</span></span></label>';
+    }).join('') + '</div>' : '') +
+    '<p class="sub" style="margin:0">年が書いていない日付は、本番日に近い年にします。中身が空のタブは出しません。同じ名前のページがもうあれば作りません。</p>' +
+    '<div class="row spread"><button class="btn" data-act="closeOv">やめる</button><button class="btn pri" data-act="pjImpGo"' + (busy || !(total || (m.extra || []).length) ? ' disabled' : '') + '>' + (busy ? '<i class="spin"></i>取り込んでいます…' : (total || (m.extra || []).length ? (total ? total + '件' : '') + ((m.extra || []).length ? (total ? '＋' : '') + (m.extra || []).length + 'ページ' : '') + 'を取り込む' : '入れるものがありません')) + '</button></div>';
 }
 /* 自分だけのメモ */
 function myMemo(k){ return ((S.data.parts || {}).mymemo || {})[k] || ''; }
@@ -1702,18 +1797,22 @@ function drawer(){
   NAV_GO = [];
   var go = function(set, label, cls){ NAV_GO.push(set); return '<button class="' + (cls || 'navsub') + '" data-act="navGo" data-v="' + (NAV_GO.length - 1) + '">' + label + '</button>'; };
   var cur = VIEW_TITLE[S.view];
-  var items = PAGES.map(function(p){
-    if(!can(p) && p !== 'ホーム') return '';
+  var items = tabVisible().map(function(t){
+    if(t.cp) return '<div class="acc"><div class="acch' + (tabIsCur(t) ? ' cur' : '') + '">' + go({ cp:t.id }, '<span class="ic">' + ICON_PAGE + '</span><span class="grow">' + esc(t.name) + '</span>', 'navgo') + '</div></div>';
+    var p = t.std;
     var subs = NAV_SUB[p] ? NAV_SUB[p]() : [], open = !!S.acc[p], n = navCount(p);
-    var head = '<div class="acch' + (cur === p ? ' cur' : '') + '">' + go({ page:p }, '<span class="ic">' + (ICONS[p] || '') + '</span><span class="grow">' + esc(p) + '</span>' + (n ? '<span class="cnt tab" title="あなたの担当">' + n + '</span>' : ''), 'navgo') +
+    var head = '<div class="acch' + (cur === p ? ' cur' : '') + '">' + go({ page:p }, '<span class="ic">' + (ICONS[p] || '') + '</span><span class="grow">' + esc(t.name) + '</span>' + (n ? '<span class="cnt tab" title="あなたの担当">' + n + '</span>' : ''), 'navgo') +
       (subs.length ? '<button class="acct" data-act="acc" data-v="' + esc(p) + '" aria-expanded="' + open + '" aria-label="' + esc(p) + 'の中を' + (open ? '閉じる' : '開く') + '">' + (open ? '▴' : '▾') + '</button>' : '') + '</div>';
     return '<div class="acc">' + head + (open ? '<div class="accb">' + subs.map(function(x){ return go(Object.assign({ page:p }, x[1]), esc(x[0])); }).join('') + '</div>' : '') + '</div>';
   }).join('');
   return '<div class="ov" data-act="closeOv"></div><nav class="drawer" aria-label="メニュー"><div class="row spread" style="padding:4px 4px 10px"><div style="min-width:0"><small class="sub">' + esc(S.data.project.client || '') + '</small><div style="font-weight:700">' + esc(S.data.project.name) + '</div></div><button class="iconbtn" data-act="closeOv" aria-label="閉じる">✕</button></div>' + items +
+    '<div class="acc"><div class="acch">' + go({ tabMgr:true }, '<span class="ic">＋</span><span class="grow">ページの管理（追加・並べ替え）</span>', 'navgo') + '</div></div>' +
     '<div class="accfoot"><button class="navsub" data-act="go" data-v="top">← プロジェクト一覧へ</button><button class="navsub" data-act="logout">ログアウト</button></div></nav>';
 }
 function applyNav(set){
   S.drawer = false; S.bell = false;
+  if(set.tabMgr){ ACT.tabMgr(); return; }
+  if(set.cp){ ACT.cpOpen(set.cp); return; }
   if('todoStatus' in set) S.todoStatus = set.todoStatus;
   if('todoMine' in set) S.todoMine = set.todoMine;
   if('atkKind' in set){ S.atkKind = set.atkKind; S.filter.atk = ''; }
@@ -1738,6 +1837,7 @@ var ICON_P = {
   '権限・連携':'<rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>'
 };
 var ICONS = {}; Object.keys(ICON_P).forEach(function(k){ ICONS[k] = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICON_P[k] + '</svg>'; });
+var ICON_PAGE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>';
 var ICON_MENU = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>';
 var ICON_BELL = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>';
 
@@ -1758,6 +1858,7 @@ function modalHtml(){
   if(m.type === 'who') body = whoModal();
   else if(m.type === 'import') body = importModal();
   else if(m.type === 'pjimp') body = pjImpModal();
+  else if(m.type === 'tabs') body = tabMgrModal();
   else if(m.type === 'cols'){
     var key = m.key, hide = hiddenCols(key), list = allCols(key);
     body = '<h2>項目（列）の追加・並べ替え</h2><p class="sub" style="margin:0">' + esc(cfgLabel(key)) + ' の表です。<b>⠿ をつかんで</b>（スマホは行を長押しして）上下に動かすと、表の列の並びが変わります。チェックを外すと表に出なくなります（入っているデータは消えません）。この設定はこのプロジェクトのみんなに共通です。</p>' +
@@ -1767,7 +1868,7 @@ function modalHtml(){
           '<label class="cmshow" title="表に出す"><input type="checkbox" data-cm="show" data-v="' + esc(f) + '"' + (on ? ' checked' : '') + ' aria-label="' + esc(headText(key, f)) + 'を表に出す"></label>' +
           (x ? '<input class="cell box" data-cm="label" data-v="' + esc(f) + '" value="' + esc(c.label) + '" aria-label="項目の名前"><select class="cell box" style="width:auto" data-cm="type" data-v="' + esc(f) + '" aria-label="種類">' + Object.keys(TYPE_NAME).map(function(t){ return '<option value="' + t + '"' + (c.type === t ? ' selected' : '') + '>' + TYPE_NAME[t] + '</option>'; }).join('') + '</select>' +
             (c.type === 'choice' ? '<button class="btn sm edit" data-act="xChoice" data-v="' + esc(f) + '">✏️ 選択肢</button>' : '') + '<button class="del" data-act="xDel" data-v="' + esc(f) + '" title="この項目を削除" aria-label="この項目を削除">' + ICON_DEL + '</button>'
-          : '<span class="grow">' + esc(headText(key, f)) + '</span>' + (choiceEditable(key, f) ? '<button class="btn sm edit" data-act="colChoice" data-v="' + esc(f) + '">✏️ 選択肢</button>' : '') + '<span class="sub">はじめからある項目</span>') + '</div>';
+          : (key === 'pg' ? '<input class="cell box" data-pglabel="' + esc(f) + '" value="' + esc(headText(key, f)) + '" aria-label="項目の名前" title="名前を変えられます">' : '<span class="grow">' + esc(headText(key, f)) + '</span>') + (choiceEditable(key, f) ? '<button class="btn sm edit" data-act="colChoice" data-v="' + esc(f) + '">✏️ 選択肢</button>' : '') + '<span class="sub">はじめからある項目</span>') + '</div>';
       }).join('') + '</div>' +
       '<form class="row addx" data-form="xAdd"><b class="sub">新しい項目</b><input id="xName" class="cell box" style="flex:1;min-width:140px" placeholder="例：電話番号" aria-label="新しい項目の名前"><select id="xType" class="cell box" style="width:auto" aria-label="種類">' + Object.keys(TYPE_NAME).map(function(t){ return '<option value="' + t + '">' + TYPE_NAME[t] + '</option>'; }).join('') + '</select><button class="btn gold" type="submit">＋ 項目を追加</button></form>' +
       '<div class="row spread"><button class="btn sm" data-act="colReset">はじめの並びに戻す</button><button class="btn pri" data-act="closeOv">閉じる</button></div>';
@@ -2008,6 +2109,17 @@ function pjCard(p){
       }).join('') + (more > 0 ? '<button class="pjali more" data-act="openPjTodo" data-v="' + esc(p.id) + '|期限切れ|' + (s.scope === 'all' ? '0' : '1') + '">ほか ' + more + '件 →</button>' : '') + '</div>'
     : '<div class="pjal ok sub">締切が近いToDoはありません</div>') + '</div>';
 }
+/* 終了したプロジェクト：押すと一覧が開き、押すとそのプロジェクトに入れる */
+function endedBlock(b){
+  var list = b.ended || [];
+  if(!list.length) return '';
+  return '<div><button class="btn" data-act="endedTog" aria-expanded="' + !!S.showEnded + '">' + (S.showEnded ? '▴ ' : '▾ ') + '終了したプロジェクト（' + list.length + '）</button></div>' +
+    (S.showEnded ? '<div class="grid g2">' + list.map(function(p){
+      return '<button class="pjcard ended" data-act="openPj" data-v="' + esc(p.id) + '"><div class="cardhead"><span class="sub">' + esc(p.client) + (p.kind ? ' ・ ' + esc(p.kind) : '') + '</span><span class="pill p-gray">終了</span></div>' +
+        '<div class="cardhead" style="align-items:flex-end"><span class="nm">' + esc(p.name) + '</span><span class="sub tab">' + (p.date ? esc(p.date.replace(/-/g, '/')) + ' 本番' : '') + '</span></div>' +
+        '<span class="sub tab">ToDo ' + p.summary.done + '/' + p.summary.total + ' 完了' + (p.role ? ' ・ ' + esc(p.role) : '') + '</span></button>';
+    }).join('') + '</div>' : '');
+}
 function viewTop(){
   var b = S.boot;
   if(!b) return header() + '<main class="content">' + skeleton('あなたのプロジェクトを読み込んでいます…', 4) + '</main>' + footer();
@@ -2015,7 +2127,7 @@ function viewTop(){
     '<div><h2 style="font-size:20px">' + esc(b.me.name) + 'さんのプロジェクト</h2><p class="sub">関わっているプロジェクトを本番が近い順に表示しています。押すとそのプロジェクトに入ります。</p></div>' +
     (b.mine.length ? '<div class="grid g2">' + b.mine.map(pjCard).join('') + '</div>' : '<div class="panel empty">参加中のプロジェクトはまだありません。管理者に「PJメンバー」シートへの登録を頼んでください。</div>') +
     (b.others.length ? '<h2 style="font-size:16px">そのほかのプロジェクト</h2><div class="grid g2">' + b.others.map(pjCard).join('') + '</div>' : '') +
-    '</main>' + footer();
+    endedBlock(b) + '</main>' + footer();
 }
 
 /* ========== ホーム ========== */
@@ -2032,9 +2144,12 @@ function viewHome(){
                '<button class="stat" data-tone="warn" data-act="todoFilter" data-v="7日以内"><span>7日以内の締切</span><b>' + week + '</b></button>' +
                '<button class="stat" data-tone="info" data-act="todoFilter" data-v="未完了"><span>あなたのToDo（未完了）</span><b>' + (mine.length + hwOpen) + '</b></button>' : '') +
     '<div class="stat gold"><span>本番まで' + (p.date ? '（' + md(p.date) + '）' : '') + '</span><b>' + (p.days !== null ? p.days + '<small style="font-size:13px"> 日</small>' : '-') + '</b></div></div>';
-  var tiles = '<div class="grid auto navtiles">' + PAGES.filter(function(x){ return x !== 'ホーム'; }).map(function(x){
-    return can(x) ? '<button class="tile" data-act="page" data-v="' + esc(x) + '"><span class="ic">' + (ICONS[x] || '') + '</span><span class="grow">' + esc(x) + '</span><span class="arr">→</span></button>' : '<span class="tile x"><span class="ic">' + (ICONS[x] || '') + '</span><span class="grow">' + esc(x) + '（閲覧不可）</span></span>';
-  }).join('') + '</div>';
+  var tiles = '<div class="grid auto navtiles">' + tabList().filter(function(t){ return t.show && t.std !== 'ホーム'; }).map(function(t){
+    if(t.cp) return '<button class="tile" data-act="cpOpen" data-v="' + esc(t.id) + '"><span class="ic">' + ICON_PAGE + '</span><span class="grow">' + esc(t.name) + '</span><span class="arr">→</span></button>';
+    var x = t.std;
+    return can(x) ? '<button class="tile" data-act="page" data-v="' + esc(x) + '"><span class="ic">' + (ICONS[x] || '') + '</span><span class="grow">' + esc(t.name) + '</span><span class="arr">→</span></button>' : '<span class="tile x"><span class="ic">' + (ICONS[x] || '') + '</span><span class="grow">' + esc(t.name) + '（閲覧不可）</span></span>';
+  }).join('') + '<button class="tile add" data-act="tabMgr"><span class="ic">＋</span><span class="grow">ページを追加</span></button></div>';
+  var stars = homeStars();
   var boxes = [];
   if(canTodo && 'todo' in d.parts){
     var all = P('todo'), done = all.filter(function(t){ return t.status === '完了'; }).length;
@@ -2075,8 +2190,9 @@ function viewHome(){
       }).join('') + '</div>' : '<p class="sub">担当中のアタック先はありません。</p>') + '</div>';
   }
   var panels = d.me.staff ? todoPanel + atkPanel : atkPanel + todoPanel;
-  return page('<div class="row spread"><p class="sub" style="margin:0">あなたの役割：<b>' + esc(p.role || '—') + '</b>' + (p.client ? ' ・ ' + esc(p.client) : '') + '</p>' + chartToggle() + '</div>' +
-    stats + tiles + charts(boxes) + '<div class="grid g2" style="align-items:start">' + panels + '</div>');
+  return page((p.state === '終了' ? '<div class="warnbox" role="status"><b>このプロジェクトは終了しています</b><span class="sub">記録として見たり直したりできます。もう一度動かすときは「権限・連携」で状態を変えてください。</span></div>' : '') +
+    '<div class="row spread"><p class="sub" style="margin:0">あなたの役割：<b>' + esc(p.role || '—') + '</b>' + (p.client ? ' ・ ' + esc(p.client) : '') + '</p>' + chartToggle() + '</div>' +
+    stats + stars + tiles + charts(boxes) + '<div class="grid g2" style="align-items:start">' + panels + '</div>');
 }
 
 /* ========== ToDo ========== */
@@ -2655,6 +2771,300 @@ function viewGuest(){
     '</main><div class="foot">30秒ごとに自動で最新にします</div>';
 }
 
+/* ========== ページ（タブ）：標準のページ＋型から作ったページ ==========
+   ・並び・名前・表示は「ページ」シート（key: tab）。標準のページは 型「std:ToDo」の行で上書きする（行が無ければはじめのまま）
+   ・型から作ったページの中身は「ページ内容」シート（key: pg）。1行＝1項目。どの列に何を入れるかは PGT（型の決まり）で決める */
+var PGT = {
+  info:{ name:'説明（項目と内容）', use:'概要・実施概要・前提', desc:'見出しごとに「項目名＋本文」を並べます。★の項目はホームにも出ます。',
+    cols:[{ f:'a', h:'見出し', w:140 }, { f:'b', h:'項目名', w:150 }, { f:'note', h:'本文', w:420, long:true }, { f:'st', h:'★', w:70, choice:['','★'] }],
+    sample:[{ a:'基本情報', b:'名称', note:'' }, { a:'基本情報', b:'会場', note:'' }, { a:'狙い', b:'①', note:'' }] },
+  budget:{ name:'予算・見積', use:'予算・見積書・収支', desc:'項目・積算・金額を入れると、小計・％の加算・合計を自動で出します。',
+    cols:[{ f:'a', h:'項目', w:200 }, { f:'b', h:'積算・メモ', w:320 }, { f:'n', h:'金額（円）', w:120, num:true }, { f:'st', h:'行の種類', w:120, choice:['項目','小計','割合'] }, { f:'c', h:'割合（％）', w:90, num:true }],
+    sample:[{ a:'交通費', b:'単価 × 人数', n:'0', st:'項目' }, { a:'宿泊費', b:'単価 × 泊数 × 人数', n:'0', st:'項目' }, { a:'小計', st:'小計' }, { a:'推進費', b:'小計の10%', st:'割合', c:'10' }] },
+  days:{ name:'行程（Dayカード）', use:'プログラム・旅程・当日の流れ', desc:'Dayや日付ごとのカードを横に並べます。内容は1行に1つずつ書きます。',
+    cols:[{ f:'a', h:'Day', w:90 }, { f:'b', h:'時期・日付', w:120 }, { f:'c', h:'場所', w:150 }, { f:'st', h:'テーマ', w:110 }, { f:'note', h:'内容（1行に1つ）', w:360, long:true }],
+    sample:[{ a:'Day 1', b:'', c:'', st:'準備', note:'' }, { a:'Day 2', b:'', c:'', st:'本番', note:'' }] },
+  mile:{ name:'マイルストーン', use:'全体スケジュール・節目', desc:'節目を時系列に並べます。「2027-04-01」でも「2027年1月（目安）」でも書けます。',
+    cols:[{ f:'a', h:'時期', w:170 }, { f:'b', h:'出来事', w:360 }, { f:'st', h:'状態', w:110, choice:['未着手','予定','待ち','仮','完了'] }, { f:'note', h:'メモ', w:220 }],
+    sample:[{ a:'', b:'キックオフ', st:'予定' }, { a:'', b:'本番', st:'予定' }] },
+  issue:{ name:'課題・未決事項', use:'要確認リスト・決定ログ', desc:'決めることと結論を残します。状態を「決定」にすると決定ログに移ります。',
+    cols:[{ f:'a', h:'決めること', w:320 }, { f:'b', h:'関連', w:100 }, { f:'c', h:'誰に確認', w:120 }, { f:'st', h:'状態', w:100, choice:['未決','確認中','決定'] }, { f:'note', h:'決定内容・メモ', w:260 }, { f:'n', h:'決定日', w:110 }],
+    sample:[{ a:'', st:'未決' }] },
+  idea:{ name:'案の比較（カード）', use:'複数案から選ぶ・企画案', desc:'案をカードで並べ、「おすすめ」「採用」の印を付けます。',
+    cols:[{ f:'a', h:'案の名前', w:240 }, { f:'note', h:'中身', w:340, long:true }, { f:'b', h:'ねらい・メモ', w:200 }, { f:'st', h:'印', w:110, choice:['','おすすめ','採用','不採用'] }],
+    sample:[{ a:'案1', note:'' }, { a:'案2', note:'' }, { a:'案3', note:'' }] },
+  doc:{ name:'文書（自由記述）', use:'ルール・メモ・議事録', desc:'見出しと本文を書きます。「・」で始まる行は箇条書き、「[ ]」で始まる行はチェックになります。',
+    cols:[{ f:'a', h:'見出し', w:200 }, { f:'note', h:'本文', w:520, long:true }, { f:'st', h:'必読', w:90, choice:['','必読'] }],
+    sample:[{ a:'はじめに', note:'' }, { a:'ルール', note:'・\n・' }] },
+  calc:{ name:'試算表（パターン比較）', use:'費用試算・人数別の比較', desc:'行＝パターン、列＝値で並べて比べます。列の名前と目標の値を決めると、目標を超えた値に色が付きます。',
+    cols:[{ f:'a', h:'パターン', w:180 }, { f:'b', h:'値1', w:130 }, { f:'c', h:'値2', w:130 }, { f:'n', h:'値3', w:130 }, { f:'note', h:'メモ', w:220 }],
+    sample:[{ a:'パターンA' }, { a:'パターンB' }] },
+  table:{ name:'自由な表', use:'列を自分で決める一覧', desc:'列を自分で決める表です。見出しの「＋」から列を足せます。スプレッドシートからコピーして Ctrl+V で貼り付けられます。',
+    cols:[{ f:'a', h:'名前', w:200 }],
+    sample:[{ a:'' }, { a:'' }] }
+};
+var PGT_ORDER = ['info','budget','days','mile','issue','idea','doc','calc','table'];
+var PGT_THUMB = {
+  info:'<i class="tb w3"></i><i class="tb w7 l"></i><i class="tb w3"></i><i class="tb w7 l"></i><i class="tb w3"></i><i class="tb w7 l"></i>',
+  budget:'<i class="tb w7 l"></i><i class="tb w3"></i><i class="tb w7 l"></i><i class="tb w3"></i><i class="tb w7 d"></i><i class="tb w3 g"></i>',
+  days:'<i class="tc g"></i><i class="tc"></i><i class="tc"></i><i class="tc"></i>',
+  mile:'<i class="tl"></i><i class="td ok"></i><i class="td g"></i><i class="td"></i><i class="td"></i>',
+  issue:'<i class="tp w"></i><i class="tb w8 l"></i><i class="tp w"></i><i class="tb w8 l"></i><i class="tp ok"></i><i class="tb w8 l"></i>',
+  idea:'<i class="tq g"></i><i class="tq"></i><i class="tq"></i><i class="tq"></i><i class="tq"></i><i class="tq"></i>',
+  doc:'<i class="tb w5 d"></i><i class="tb w10 l"></i><i class="tb w9 l"></i><i class="tb w7 l"></i>',
+  calc:'<i class="tq d"></i><i class="tq d"></i><i class="tq d"></i><i class="tq"></i><i class="tq"></i><i class="tq g"></i>',
+  table:'<i class="tq d"></i><i class="tq d"></i><i class="tq d"></i><i class="tq"></i><i class="tq"></i><i class="tq"></i>'
+};
+var STD_NOTE = { 'ホーム':'はじめの画面（外せません）' };
+PILL.pg = { '完了':'p-ok', '待ち':'p-warn', '未着手':'p-gray', '予定':'p-info', '仮':'p-gray', '未決':'p-warn', '確認中':'p-info', '決定':'p-ok', 'おすすめ':'p-gold', '採用':'p-ok', '不採用':'p-gray', '★':'p-gold', '必読':'p-bad', '項目':'p-gray', '小計':'p-info', '割合':'p-warn' };
+
+function tabRowOf(p){ return P('tab').filter(function(r){ return r.type === 'std:' + p; })[0] || null; }
+function pgLabel(p){ var r = tabRowOf(p); return (r && r.name) || p; }
+function tabOrd(r, d){ return r && r.ord !== '' && r.ord != null ? Number(r.ord) : d; }
+/* すべてのページ（隠したものも）を並び順で */
+function tabList(){
+  var out = [];
+  PAGES.forEach(function(p, i){
+    var r = tabRowOf(p);
+    out.push({ key:'s:' + p, std:p, id: r ? r.id : '', name: (r && r.name) || p, type:'std', show: p === 'ホーム' ? true : (r ? r.show !== false : true), ord: tabOrd(r, i), i:i });
+  });
+  P('tab').forEach(function(r, i){
+    if(String(r.type).indexOf('std:') === 0) return;
+    out.push({ key:'c:' + r.id, cp:true, id:r.id, name: r.name || '（名前なし）', type: PGT[r.type] ? r.type : 'table', show: r.show !== false, ord: tabOrd(r, 100 + i), i: 100 + i, cfg: jparse(r.cfg, {}) || {} });
+  });
+  return out.sort(function(a, b){ return a.ord - b.ord || a.i - b.i; });
+}
+function tabCanSee(t){ return t.cp || t.std === 'ホーム' || can(t.std); }
+function tabVisible(){ return tabList().filter(function(t){ return t.show && tabCanSee(t); }); }
+function curTab(){ return S.view === 'cp' ? tabList().filter(function(t){ return t.cp && realId(t.id) === realId(S.cpId); })[0] || null : null; }
+function tabIsCur(t){ return t.cp ? (S.view === 'cp' && realId(t.id) === realId(S.cpId)) : (VIEW_TITLE[S.view] === t.std); }
+function tabBar(){
+  var list = tabVisible();
+  return '<nav class="tabbar" aria-label="ページ">' + list.map(function(t){
+    var cur = tabIsCur(t);
+    return '<button class="tbtn' + (cur ? ' on' : '') + '"' + (cur ? ' aria-current="page"' : '') + ' data-act="' + (t.cp ? 'cpOpen' : 'page') + '" data-v="' + esc(t.cp ? t.id : t.std) + '">' + esc(t.name) + '</button>';
+  }).join('') + '<button class="tbtn add" data-act="tabMgr" title="ページの追加・並べ替え・名前の変更">＋ ページ</button></nav>';
+}
+/* 標準ページの行が無ければ作る（並び・名前・表示を変えたとき） */
+function tabSet(t, o, label){
+  if(t.id && rowOf('tab', realId(t.id))){ patch('tab', [Object.assign({ id: t.id }, o)], label || 'ページ'); return; }
+  addRows('tab', [Object.assign({ name:'', type:'std:' + t.std, ord: t.ord, show: true }, o)], label || 'ページ', { noReveal:true });
+}
+function tabMove(key, dir){
+  var list = tabList(), i = list.map(function(t){ return t.key; }).indexOf(key), j = i + dir;
+  if(i < 0 || j < 0 || j >= list.length) return;
+  var t = list[i]; list[i] = list[j]; list[j] = t;
+  var pats = [], adds = [];
+  list.forEach(function(x, n){
+    if(x.ord === n) return;
+    if(x.id && rowOf('tab', realId(x.id))) pats.push({ id: x.id, ord: n });
+    else if(x.std) adds.push({ name:'', type:'std:' + x.std, ord: n, show: true });
+  });
+  if(pats.length) patch('tab', pats, 'ページの並び');
+  if(adds.length) addRows('tab', adds, 'ページの並び', { noReveal:true });
+}
+function tabAdd(type, name, sample){
+  var T = PGT[type]; if(!T) return;
+  var max = tabList().reduce(function(m, t){ return Math.max(m, t.ord); }, 0);
+  var u = addRows('tab', [{ name: name || T.name, type: type, ord: max + 1, show: true, cfg: '' }], 'ページの追加', { noReveal:true });
+  var pid = u.ids[0];
+  if(sample) addRows('pg', T.sample.map(function(s, i){ return Object.assign({ page: pid, ord: i + 1 }, s); }), 'ページの中身', { noReveal:true, noUndo:true });
+  return pid;
+}
+function tabDel(t){
+  var ids = P('pg').filter(function(r){ return realId(r.page) === realId(t.id); }).map(function(r){ return r.id; });
+  if(ids.length) delRows('pg', ids, '', { quiet:true });
+  delRows('tab', [t.id], '「' + t.name + '」のページ');
+  if(S.view === 'cp' && realId(S.cpId) === realId(t.id)) loadView('home');
+}
+function tabCfgSet(t, fn){ var c = clone(t.cfg || {}); fn(c); patch('tab', [{ id: t.id, cfg: JSON.stringify(c) }], 'ページの設定'); }
+
+/* ---- ページの管理（小さな画面） ---- */
+function tabMgrModal(){
+  var m = S.modal, list = tabList();
+  var rows = list.map(function(t, i){
+    var see = tabCanSee(t), lock = t.std === 'ホーム';
+    return '<div class="cmrow tabrow' + (t.show ? '' : ' off') + '">' +
+      '<span class="mv"><button class="iconbtn sm" data-act="tabUp" data-v="' + esc(t.key) + '"' + (i ? '' : ' disabled') + ' aria-label="' + esc(t.name) + 'を上へ">▲</button><button class="iconbtn sm" data-act="tabDown" data-v="' + esc(t.key) + '"' + (i < list.length - 1 ? '' : ' disabled') + ' aria-label="' + esc(t.name) + 'を下へ">▼</button></span>' +
+      '<label class="cmshow" title="タブに出す"><input type="checkbox" data-tabshow="' + esc(t.key) + '"' + (t.show ? ' checked' : '') + (lock ? ' disabled' : '') + ' aria-label="' + esc(t.name) + 'をタブに出す"></label>' +
+      '<input class="cell box" data-tabname="' + esc(t.key) + '" value="' + esc(t.name) + '" aria-label="ページの名前">' +
+      '<span class="pill ' + (t.cp ? 'p-gold' : 'p-gray') + '">' + esc(t.cp ? PGT[t.type].name : '標準') + '</span>' +
+      (t.cp ? '<button class="del" data-act="tabDel" data-v="' + esc(t.key) + '" title="このページを削除" aria-label="' + esc(t.name) + 'を削除">' + ICON_DEL + '</button>'
+            : '<span class="sub" style="min-width:64px">' + (lock ? '固定' : (see ? (t.name !== t.std ? '元：' + esc(t.std) : '') : '閲覧不可')) + '</span>') + '</div>';
+  }).join('');
+  var pick = m.pick || 'info', T = PGT[pick];
+  var cards = PGT_ORDER.map(function(k){
+    return '<button type="button" class="tpl' + (k === pick ? ' on' : '') + '" data-act="tabPick" data-v="' + k + '" aria-pressed="' + (k === pick) + '"><span class="thumb t-' + k + '" aria-hidden="true">' + PGT_THUMB[k] + '</span><b>' + esc(PGT[k].name) + '</b><span class="sub">' + esc(PGT[k].use) + '</span></button>';
+  }).join('');
+  return '<h2>ページの管理</h2><p class="sub" style="margin:0">▲▼で順番を変え、チェックを外すとタブに出なくなります（中身は消えません）。名前は書き換えるとすぐ保存されます。標準のページの名前を変えても、中身や権限はそのままです。この設定はこのプロジェクトのみんなに共通です。</p>' +
+    '<div class="cmlist">' + rows + '</div>' +
+    '<h2 style="margin-top:8px">＋ ページを追加</h2><p class="sub" style="margin:0">1 型を選ぶ → 2 名前とはじめの中身を決める</p>' +
+    '<div class="tplgrid">' + cards + '</div>' +
+    '<div class="panel tplpick"><div class="grow"><span class="sub" style="font-weight:700;color:var(--gold-ink)">選んだ型</span><b style="font-size:16px">' + esc(T.name) + '</b><span class="sub">' + esc(T.desc) + '</span><span class="sub">列：' + T.cols.map(function(c){ return esc(c.h); }).join('・') + '</span></div>' +
+    '<form class="grid" style="gap:8px;min-width:240px" data-form="tabNew"><label class="fld">ページの名前<input id="tabNewName" value="' + esc(m.name != null ? m.name : T.name.replace(/（.*）/, '')) + '"></label>' +
+    '<fieldset class="radios"><legend class="sub">はじめの中身</legend><label><input type="radio" name="init" value="sample" checked> 見本の行を入れる</label><label><input type="radio" name="init" value="empty"> 空で作る</label></fieldset>' +
+    '<button class="btn pri" type="submit">このページを追加</button></form></div>' +
+    '<div class="row spread"><span class="sub">ほかのプロジェクトシートのタブも、「権限・連携」→「プロジェクトシートから取り込む」で、このページの形で入れられます。</span><button class="btn pri" data-act="closeOv">閉じる</button></div>';
+}
+
+/* ---- 型から作ったページ：表（編集）のしくみに型の列を渡す ---- */
+var PG_T = null;
+function pgCtx(t){
+  var T = PGT[t.type] || PGT.table, labels = (t.cfg && t.cfg.labels) || {};
+  PG_T = t;
+  META.pg.heads = {}; W.pg = {}; CELL.pg = {};
+  META.pg.status = T.cols.some(function(c){ return c.f === 'st' && c.choice && c.choice.length > 2; }) ? 'st' : '';
+  T.cols.forEach(function(c){
+    META.pg.heads[c.f] = labels[c.f] || c.h; W.pg[c.f] = c.w;
+    CELL.pg[c.f] = c.choice ? function(r){ return stSel('pg', r, c.f, c.choice); }
+      : c.long ? function(r){ return '<textarea class="cell" rows="2" data-t="pg" data-f="' + c.f + '" data-id="' + esc(r.id) + '" aria-label="' + esc(headText('pg', c.f)) + '">' + esc(r[c.f]) + '</textarea>'; }
+      : c.num ? function(r){ return inp('pg', r.id, c.f, r[c.f], { cls:' tab', extra:' inputmode="decimal" style="text-align:right" aria-label="' + esc(headText('pg', c.f)) + '"' }); }
+      : txt('pg', c.f, c.f === 'a' ? '' : '—');
+  });
+  return T;
+}
+function pgColDef(f){ var T = PG_T ? (PGT[PG_T.type] || PGT.table) : null; return T ? T.cols.filter(function(c){ return c.f === f; })[0] : null; }
+function pgRows(pid){ return P('pg').filter(function(r){ return realId(r.page) === realId(pid); }).sort(function(a, b){ return (Number(a.ord) || 0) - (Number(b.ord) || 0); }); }
+function pgNum(v){ var s = String(v == null ? '' : v).replace(/[,，¥￥円\s]/g, ''); var m = s.match(/-?\d+(\.\d+)?/); return m ? Number(m[0]) : 0; }
+function pgYen(n){ return Math.round(n).toLocaleString('ja-JP'); }
+function pgLines(text){ return String(text || '').split(/\n/); }
+function pgBody(text){
+  var out = '', list = '';
+  var flush = function(){ if(list){ out += '<ul class="pgul">' + list + '</ul>'; list = ''; } };
+  pgLines(text).forEach(function(l){
+    var s = l.trim(), m;
+    if(!s){ flush(); return; }
+    if((m = s.match(/^\[( |x|X|✓)\]\s*(.*)$/))){ flush(); out += '<div class="pgchk"><span class="box' + (m[1] !== ' ' ? ' on' : '') + '" aria-hidden="true">' + (m[1] !== ' ' ? '✓' : '') + '</span><span>' + esc(m[2]) + '</span></div>'; return; }
+    if((m = s.match(/^(?:[・\-\*•]|\d+[.．、)])\s*(.*)$/))){ list += '<li>' + esc(m[1]) + '</li>'; return; }
+    flush(); out += '<p>' + esc(s) + '</p>';
+  });
+  flush();
+  return out;
+}
+function pgStat(label, v, cls){ return '<div class="stat' + (cls ? ' ' + cls : '') + '"><span>' + label + '</span><b class="tab">' + v + '</b></div>'; }
+function pgEmpty(t){ return '<div class="panel empty">まだ中身がありません。「編集する」を押して行を足すか、スプレッドシートからコピーして、編集の表で Ctrl+V で貼り付けてください。</div>'; }
+
+/* ---- 型ごとの見た目（見るとき） ---- */
+var PGV = {
+  info: function(rows, t){
+    var secs = [], by = {};
+    rows.forEach(function(r){ var k = r.a || ''; if(!by[k]){ by[k] = []; secs.push(k); } by[k].push(r); });
+    return '<div class="pgcols">' + secs.map(function(k){
+      return '<section class="panel"><h2>' + esc(k || '（見出しなし）') + '</h2><div class="kv">' + by[k].map(function(r){
+        return r.b ? '<div class="kvrow"><span class="k">' + (r.st === '★' ? '<span class="star" title="ホームに出す">★</span>' : '') + esc(r.b) + '</span><span class="v pre">' + esc(r.note) + '</span></div>'
+                   : '<div class="kvrow one"><span class="v pre">' + esc(r.note) + '</span></div>';
+      }).join('') + '</div></section>';
+    }).join('') + '</div>';
+  },
+  budget: function(rows, t){
+    var run = 0, add = 0, lines = rows.map(function(r){
+      var k = r.st || '項目', o = { r:r, k:k };
+      if(k === '小計') o.amt = run;
+      else if(k === '割合'){ o.pct = pgNum(r.c); o.amt = Math.round(run * o.pct / 100); run += o.amt; add += o.amt; }
+      else { o.amt = pgNum(r.n); run += o.amt; }
+      return o;
+    });
+    var tax = !!S.pgTax, total = tax ? Math.round(run * 1.1) : run;
+    var seg = '<div class="seg" role="group" aria-label="税の表示"><button class="' + (tax ? '' : 'on') + '" data-act="pgTax" data-v="0">税別</button><button class="' + (tax ? 'on' : '') + '" data-act="pgTax" data-v="1">税込（10%）</button></div>';
+    return '<div class="grid stats">' + pgStat('合計（' + (tax ? '税込' : '税別') + '）', pgYen(total) + '<small> 円</small>', 'gold') + pgStat('項目の合計', pgYen(run - add) + '<small> 円</small>') + pgStat('％で加算した分', pgYen(add) + '<small> 円</small>') + '</div>' +
+      '<div class="panel" style="padding:0;gap:0;overflow:hidden"><div class="row spread" style="padding:12px 14px"><h2>内訳</h2>' + seg + '</div><div class="tblwrap"><table class="t pgt"><thead><tr><th style="width:28%">' + esc(headText('pg','a')) + '</th><th>' + esc(headText('pg','b')) + '</th><th style="width:18%;text-align:right">' + esc(headText('pg','n')) + '</th></tr></thead><tbody>' +
+      lines.map(function(o){
+        var r = o.r;
+        if(o.k === '小計') return '<tr class="sum"><th scope="row">' + esc(r.a || '小計') + '</th><td><span class="pill p-info">自動</span></td><td class="tab num">' + pgYen(o.amt) + '</td></tr>';
+        return '<tr><th scope="row">' + esc(r.a) + '</th><td class="pre">' + (o.k === '割合' ? '<span class="pill p-warn">上までの ' + esc(o.pct) + '%</span> ' : '') + esc(r.b) + '</td><td class="tab num">' + pgYen(o.amt) + '</td></tr>';
+      }).join('') + '</tbody><tfoot><tr><th scope="row">合計</th><td>' + (tax ? '税込・概算（消費税10%を含む）' : '税別・概算') + '</td><td class="tab num">' + pgYen(total) + '</td></tr></tfoot></table></div></div>';
+  },
+  days: function(rows, t){
+    return '<div class="daygrid">' + rows.map(function(r, i){
+      var items = pgLines(r.note).map(function(x){ return x.replace(/^[・\-\*•]\s*/, '').trim(); }).filter(Boolean);
+      return '<article class="dayc"><div class="row spread"><b>' + esc(r.a || 'Day ' + (i + 1)) + '</b>' + (r.b ? '<span class="pill p-gray">' + esc(r.b) + '</span>' : '') + '</div>' +
+        (r.st ? '<span class="theme">' + esc(r.st) + '</span>' : '') + (r.c ? '<span class="sub">' + esc(r.c) + '</span>' : '') +
+        (items.length ? '<ul class="pgul">' + items.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') + '</article>';
+    }).join('') + '</div>';
+  },
+  mile: function(rows, t){
+    var today = todayStr(), mark = -1;
+    rows.forEach(function(r, i){ var d = normDate(r.a); if(mark < 0 && /^\d{4}-\d{2}-\d{2}$/.test(d) && d >= today) mark = i; });
+    var next = rows.filter(function(r){ return r.st !== '完了'; })[0];
+    var line = function(r){
+      var tone = pill('pg', r.st || '未着手');
+      return '<div class="msrow"><i class="dot ' + tone + (r.st === '完了' || r.st === '待ち' ? ' full' : '') + '" aria-hidden="true"></i><span class="tab when">' + esc(r.a) + '</span><span class="what">' + esc(r.b) + (r.note ? '<span class="sub"> ・ ' + esc(r.note) + '</span>' : '') + '</span>' + stSel('pg', r, 'st', PGT.mile.cols[2].choice) + '</div>';
+    };
+    var tl = rows.map(function(r, i){ return (i === mark ? '<div class="today"><i aria-hidden="true"></i>今日 ' + md(today) + '</div>' : '') + line(r); }).join('');
+    return '<div class="pgcols"><section class="panel mstl">' + tl + '</section>' +
+      '<aside class="grid" style="align-content:start;gap:12px">' + (next ? '<div class="stat gold"><span>次の節目</span><b style="font-size:17px">' + esc(next.b || '（出来事なし）') + '</b><span class="sub">' + esc(next.a) + ' ・ ' + esc(next.st || '未着手') + '</span></div>' : '<div class="stat"><span>次の節目</span><b style="font-size:17px">すべて完了</b></div>') +
+      '<div class="grid stats">' + PGT.mile.cols[2].choice.map(function(s){ var n = rows.filter(function(r){ return (r.st || '未着手') === s; }).length; return pgStat(s, n); }).join('') + '</div></aside></div>';
+  },
+  issue: function(rows, t){
+    var st = PGT.issue.cols[3].choice, open = rows.filter(function(r){ return r.st !== '決定'; }), done = rows.filter(function(r){ return r.st === '決定'; });
+    return '<div class="grid stats">' + st.map(function(s){ var n = rows.filter(function(r){ return (r.st || '未決') === s; }).length; return pgStat(s, n, s === '未決' && n ? 'gold' : ''); }).join('') + '</div>' +
+      (open.length ? '<div class="list issue">' + open.map(function(r){
+        return '<div class="li"><div class="grow"><b>' + esc(r.a || '（決めること）') + '</b><span class="sub">' + (r.b ? '関連 ' + esc(r.b) + ' ・ ' : '') + (r.c ? '確認：' + esc(r.c) : '') + '</span>' + (r.note ? '<span class="sub pre">' + esc(r.note) + '</span>' : '') + '</div>' + stSel('pg', r, 'st', st) + '</div>';
+      }).join('') + '</div>' : '<div class="panel empty">決めることは残っていません。</div>') +
+      '<section class="panel dashed"><h2>決定ログ</h2>' + (done.length ? '<div class="list">' + done.map(function(r){
+        return '<div class="li"><span class="pill p-ok">決定</span><div class="grow"><b>' + esc(r.a) + '</b><span class="sub pre">' + esc(r.note || '（決定内容を書いてください）') + '</span></div><span class="sub tab">' + esc(r.n ? md(normDate(r.n)) : '') + '</span>' + stSel('pg', r, 'st', st) + '</div>';
+      }).join('') + '</div>' : '<p class="sub" style="margin:0">状態を「決定」にすると、決定日と内容がここに残ります。</p>') + '</section>';
+  },
+  idea: function(rows, t){
+    return '<div class="ideagrid">' + rows.map(function(r, i){
+      var on = r.st === '採用';
+      return '<article class="ideac' + (on ? ' on' : '') + (r.st === '不採用' ? ' off' : '') + '"><div class="row spread"><span class="sub" style="font-weight:700">案' + (i + 1) + '</span>' + (r.st && r.st !== '採用' ? '<span class="pill ' + pill('pg', r.st) + '">' + esc(r.st) + '</span>' : '') + '</div>' +
+        '<h3>' + esc(r.a || '（案の名前）') + '</h3><p class="pre">' + esc(r.note) + '</p>' + (r.b ? '<span class="sub pre">' + esc(r.b) + '</span>' : '') +
+        '<div class="row" style="justify-content:flex-end;margin-top:auto"><button class="btn sm' + (on ? ' ok' : '') + '" data-act="pgPick" data-v="' + esc(r.id) + '">' + (on ? '採用中' : '採用にする') + '</button></div></article>';
+    }).join('') + '</div>';
+  },
+  doc: function(rows, t){
+    var must = rows.some(function(r){ return r.st === '必読'; });
+    var heads = rows.filter(function(r){ return r.a; });
+    return '<div class="pgcols"><article class="panel docv">' + (must ? '<span class="pill p-bad" style="align-self:flex-start">必読</span>' : '') +
+      rows.map(function(r){ return (r.a ? '<h2 id="pgh-' + esc(r.id) + '">' + esc(r.a) + '</h2>' : '') + pgBody(r.note); }).join('') + '</article>' +
+      (heads.length > 1 ? '<aside class="panel toc"><b class="sub">目次</b>' + heads.map(function(r){ return '<a href="#pgh-' + esc(r.id) + '">' + esc(r.a) + '</a>'; }).join('') + '</aside>' : '') + '</div>';
+  },
+  calc: function(rows, t){
+    var g = t.cfg.goal || {}, gf = g.f || '', gm = g.max === '' || g.max == null ? null : pgNum(g.max);
+    var vf = ['b','c','n'];
+    var setting = '<details class="panel"><summary><b>列の名前と目標</b> <span class="sub">（目標を超えた値に色が付きます）</span></summary><div class="grid g3" style="margin-top:8px">' +
+      vf.map(function(f){ return '<label class="fld">' + esc(PGT.calc.cols.filter(function(c){ return c.f === f; })[0].h) + 'の名前<input data-pglabel="' + f + '" value="' + esc(headText('pg', f)) + '"></label>'; }).join('') + '</div>' +
+      '<div class="row"><label class="fld">目標を見る列<select data-pggoal="f"><option value="">なし</option>' + vf.map(function(f){ return '<option value="' + f + '"' + (gf === f ? ' selected' : '') + '>' + esc(headText('pg', f)) + '</option>'; }).join('') + '</select></label><label class="fld">この値を超えたら色<input data-pggoal="max" value="' + esc(g.max == null ? '' : g.max) + '" placeholder="例：30"></label></div></details>';
+    return setting + '<div class="panel" style="padding:0;overflow:hidden"><div class="tblwrap"><table class="t pgt"><thead><tr><th>' + esc(headText('pg','a')) + '</th>' + vf.map(function(f){ return '<th style="text-align:right">' + esc(headText('pg', f)) + '</th>'; }).join('') + '<th>' + esc(headText('pg','note')) + '</th></tr></thead><tbody>' +
+      rows.map(function(r){ return '<tr><th scope="row">' + esc(r.a) + '</th>' + vf.map(function(f){ var over = gf === f && gm !== null && String(r[f]).trim() !== '' && pgNum(r[f]) > gm; return '<td class="tab num"><span class="' + (over ? 'over' : '') + '">' + esc(r[f]) + '</span></td>'; }).join('') + '<td class="sub pre">' + esc(r.note) + '</td></tr>'; }).join('') +
+      '</tbody></table></div>' + (gf && gm !== null ? '<p class="sub" style="margin:0;padding:10px 14px"><span class="over">色つき</span>＝「' + esc(headText('pg', gf)) + '」が ' + esc(g.max) + ' を超えたもの</p>' : '') + '</div>';
+  }
+};
+
+/* ---- 型から作ったページの画面 ---- */
+function pgEditBody(t, rows){
+  S.vis.pg = rows.map(function(r){ return r.id; });
+  var n = 0;
+  if(isM()){
+    var T = PGT[t.type] || PGT.table;
+    return colBtn('pg') + rows.map(function(r){
+      return swipe('pg', r, '<div class="card">' + T.cols.map(function(c){ return '<label class="sub">' + esc(headText('pg', c.f)) + cellHtml('pg', c.f, r) + '</label>'; }).join('') + xCard('pg', r) + '</div>');
+    }).join('') + swHint();
+  }
+  return gridHint() + '<div class="tblwrap" data-scroll="pg">' + gridStart('pg') + '<tbody>' + rows.map(function(r){ return gridRow('pg', r, ++n); }).join('') + '</tbody></table></div>';
+}
+function viewCp(){
+  var sk = needParts(['tab','pg'], 'ページ'); if(sk) return page(sk);
+  var t = curTab();
+  if(!t) return page('<div class="panel empty">このページは見つかりません。削除されたかもしれません。<button class="btn" data-act="go" data-v="home">ホームへ</button></div>');
+  var T = pgCtx(t), rows = pgRows(t.id), table = t.type === 'table' || !PGV[t.type], edit = table || S.cpEdit;
+  var head = '<div class="row spread"><div class="row"><span class="pill p-gold">型：' + esc(T.name) + '</span><span class="sub">' + esc(T.desc) + '</span></div><div class="row">' +
+    (table ? '' : '<div class="seg" role="group" aria-label="表示"><button class="' + (edit ? '' : 'on') + '" data-act="cpEdit" data-v="0">見る</button><button class="' + (edit ? 'on' : '') + '" data-act="cpEdit" data-v="1">編集する</button></div>') +
+    (edit ? '<button class="btn pri" data-act="pgAdd">＋ 行を追加</button>' : '') + '<button class="btn sm" data-act="tabMgr">ページの管理</button></div></div>';
+  if(!rows.length) return page(head + pgEmpty(t));
+  return page(head + (edit ? pgEditBody(t, rows) : PGV[t.type](rows, t)));
+}
+/* ホームに出す：説明型のページで★を付けた項目 */
+function homeStars(){
+  var out = [];
+  tabList().forEach(function(t){ if(!t.cp || t.type !== 'info' || !t.show) return; pgRows(t.id).forEach(function(r){ if(r.st === '★') out.push({ t:t, r:r }); }); });
+  if(!out.length) return '';
+  return '<div class="panel"><div class="row spread"><h2>プロジェクトの概要</h2><span class="sub">★を付けた項目</span></div><div class="kv">' + out.slice(0, 12).map(function(x){
+    return '<div class="kvrow"><span class="k">' + esc(x.r.b || x.r.a) + '</span><span class="v pre">' + esc(x.r.note) + '</span></div>';
+  }).join('') + '</div></div>';
+}
+
 /* ========== 表示（入力中の欄・スクロール位置を保ったまま描き直す） ========== */
 var RT = null, DIRTY = null, PENDING = false, TPL = document.createElement('template');
 /* 新しいHTMLと今の画面を比べて、変わったところだけ書き換える（入力中の欄・スクロールはそのまま） */
@@ -2727,7 +3137,7 @@ function idleRender(){
 }
 /* 変わった行だけを、すぐに描き直す（表の行・スマホのカード） */
 function viewHtml(){
-  return ({ home:viewHome, todo:viewTodo, attack:viewAttack, members:viewMembers, equip:viewEquip, works:viewWorks, docs:viewDocs, timetable:viewTimetable, mt:viewMt, analysis:viewAnalysis, settings:viewSettings }[S.view] || viewHome)();
+  return ({ cp:viewCp, home:viewHome, todo:viewTodo, attack:viewAttack, members:viewMembers, equip:viewEquip, works:viewWorks, docs:viewDocs, timetable:viewTimetable, mt:viewMt, analysis:viewAnalysis, settings:viewSettings }[S.view] || viewHome)();
 }
 function sliceTag(html, start, tag){
   if(tag === 'tr'){ var e = html.indexOf('</tr>', start); return e < 0 ? '' : html.slice(start, e + 5); }
@@ -2808,7 +3218,7 @@ function render(){
   else if(S.view === 'login' || !S.token) html = viewLogin();
   else if(S.view === 'top') html = viewTop();
   else if(!S.data) html = header() + '<main class="content">' + skeleton('プロジェクトのデータを読み込んでいます…') + '</main>' + footer();
-  else html = ({ home:viewHome, todo:viewTodo, attack:viewAttack, members:viewMembers, equip:viewEquip, works:viewWorks, docs:viewDocs, timetable:viewTimetable, mt:viewMt, analysis:viewAnalysis, settings:viewSettings }[S.view] || viewHome)();
+  else html = ({ cp:viewCp, home:viewHome, todo:viewTodo, attack:viewAttack, members:viewMembers, equip:viewEquip, works:viewWorks, docs:viewDocs, timetable:viewTimetable, mt:viewMt, analysis:viewAnalysis, settings:viewSettings }[S.view] || viewHome)();
   var T1 = performance.now();
   TPL.innerHTML = '<div class="app' + (isM() ? ' m' : '') + '">' + html + '</div>' + bulkBar();
   var T2 = performance.now();
@@ -2929,6 +3339,7 @@ function gridPaste(text, target){
     if(id) patches.push(Object.assign({ id:id }, o));
     else {
       if(key === 'todo') o.group = (base && base.group) || (P('todo').slice(-1)[0] || {}).group || '';
+      if(key === 'pg'){ o.page = S.cpId; o.ord = pgRows(S.cpId).reduce(function(a, x){ return Math.max(a, Number(x.ord) || 0); }, 0) + adds.length + 1; }
       if(key === 'atk'){ o.kind = S.atkKind; if(!o.name){ skipped++; return; } }
       if(key === 'guest' && !('status' in o)){ o.status = '申込'; o.src = '貼り付け'; }
       adds.push(o);
@@ -3056,6 +3467,22 @@ function busyCall(lock, label, fn){
   return fn().then(function(x){ LOCK[lock] = false; setLoad(null); render(); return x; }, function(e){ LOCK[lock] = false; fail(e); });
 }
 var ACT = {
+  /* ページ（タブ） */
+  cpOpen: function(v){ S.cpId = v; S.cpEdit = false; S.modal = null; S.drawer = false; loadView('cp'); },
+  cpEdit: function(v){ S.cpEdit = v === '1'; clearSel(); render(); },
+  pgAdd: function(){ var t = curTab(); if(!t) return; var rows = pgRows(t.id), mx = rows.reduce(function(a, r){ return Math.max(a, Number(r.ord) || 0); }, 0), T = PGT[t.type] || PGT.table; var o = { page: t.id, ord: mx + 1 }; if(t.type === 'issue') o.st = '未決'; if(t.type === 'mile') o.st = '予定'; if(t.type === 'budget') o.st = '項目'; addRows('pg', [o], '行の追加', { focus: T.cols[0].f }); },
+  tabMgr: function(){ S.modal = { type:'tabs', pick:'info' }; S.drawer = false; S.bell = false; closeCtx(); render(); },
+  tabPick: function(v){ S.modal.pick = v; S.modal.name = null; render(); },
+  tabUp: function(v){ tabMove(v, -1); },
+  tabDown: function(v){ tabMove(v, 1); },
+  tabDel: function(v){
+    var t = tabList().filter(function(x){ return x.key === v; })[0]; if(!t || !t.cp) return;
+    if(S.confirmTab !== v){ S.confirmTab = v; toast('もう一度押すと「' + t.name + '」のページと中身を削除します（元に戻すで戻せます）'); setTimeout(function(){ if(S.confirmTab === v) S.confirmTab = ''; }, 4000); return; }
+    S.confirmTab = ''; tabDel(t);
+  },
+  pgTax: function(v){ S.pgTax = v === '1'; render(); },
+  pgPick: function(v){ var r = rowOf('pg', realId(v)); if(!r) return; patch('pg', [{ id: v, st: r.st === '採用' ? '' : '採用' }], '採用'); },
+  endedTog: function(){ S.showEnded = !S.showEnded; render(); },
   go: function(v){ S.dup = null; closeCtx(); if(v === 'top'){ S.pjId = ''; S.data = null; clearSel(); loadBoot(); } else loadView(v); },
   openPj: function(v){ openPj(v); },
   openPjTodo: function(v){ var a = v.split('|'); S.todoStatus = a[1]; S.todoMine = a[2] === '1'; openPj(a[0], 'todo'); },
@@ -3069,7 +3496,7 @@ var ACT = {
   pjImpCheck: function(){ var url = val('pjImpUrl'); if(!url) return toast('スプレッドシートのURLを貼ってください'); S.modal.url = url; S.modal.busy = true; render();
     call('importPjSheet', S.token, S.pjId, url, true).then(function(r){ S.modal.busy = false; S.modal.plan = r; render(); }).catch(function(e){ S.modal.busy = false; render(); toast(errMsg(e)); }); },
   pjImpGo: function(){ var m = S.modal; m.busy = true; render();
-    call('importPjSheet', S.token, S.pjId, m.url, false).then(function(r){ var n = r.parts.reduce(function(a, p){ return a + p.n; }, 0); S.modal = null; toast('取り込みました（' + n + '件）'); openPj(S.pjId, 'home'); })
+    call('importPjSheet', S.token, S.pjId, m.url, false, m.extra || []).then(function(r){ var n = r.parts.reduce(function(a, p){ return a + p.n; }, 0); S.modal = null; toast('取り込みました（' + n + '件' + ((m.extra || []).length ? '・' + m.extra.length + 'ページ' : '') + '）'); openPj(S.pjId, 'home'); })
       .catch(function(e){ m.busy = false; render(); toast('取り込めませんでした：' + errMsg(e)); }); },
   impOpen: function(){ S.modal = { type:'import', url: S.impUrl || '', step:'url', kind: S.atkKind }; render(); },
   impLoad: function(){ impLoad(); },
@@ -3362,6 +3789,15 @@ document.addEventListener('change', function(e){
     if(rs && kd) rs.value = kd === '社員' ? '社員（担当）' : kd === 'インターン' ? 'インターン' : '学生実行委員会';
     return;
   }
+  if(el.hasAttribute('data-tabshow') || el.hasAttribute('data-tabname')){
+    var tk = el.getAttribute('data-tabshow') || el.getAttribute('data-tabname'), tt = tabList().filter(function(x){ return x.key === tk; })[0]; if(!tt) return;
+    if(el.hasAttribute('data-tabshow')) tabSet(tt, { show: el.checked }, 'ページの表示');
+    else { var nv = el.value.trim(); if(!nv){ el.value = tt.name; return; } if(nv !== tt.name) tabSet(tt, { name: tt.std && nv === tt.std ? '' : nv }, 'ページの名前'); }
+    return;
+  }
+  if(el.hasAttribute('data-pglabel')){ var pt = PG_T, lf = el.getAttribute('data-pglabel'), lv = el.value.trim(); if(!pt) return; tabCfgSet(pt, function(c){ c.labels = Object.assign({}, c.labels || {}); if(lv) c.labels[lf] = lv; else delete c.labels[lf]; }); return; }
+  if(el.hasAttribute('data-pggoal')){ var gt = PG_T, gk = el.getAttribute('data-pggoal'); if(!gt) return; tabCfgSet(gt, function(c){ c.goal = Object.assign({}, c.goal || {}); c.goal[gk] = el.value.trim(); }); return; }
+  if(el.hasAttribute('data-impx') && S.modal){ var xt = el.getAttribute('data-impx'), xl = (S.modal.extra || []).filter(function(x){ return x !== xt; }); if(el.checked) xl.push(xt); S.modal.extra = xl; render(); return; }
   if(el.hasAttribute('data-cm') && S.modal){
     var mk = S.modal.key, mf = el.getAttribute('data-v'), what = el.getAttribute('data-cm');
     editCfg(mk, function(c){
@@ -3385,6 +3821,7 @@ document.addEventListener('change', function(e){
   if(r && String(r[f]) === String(v)) return;
   var item = { id:id }; item[f] = v;
   if(key === 'atk' && f === 'status' && v !== '未連絡') item.last = todayStr();
+  if(key === 'pg' && f === 'st' && v === '決定' && PG_T && PG_T.type === 'issue' && r && !r.n) item.n = todayStr();
   if(key === 'block'){ S.sel = realId(id); if(f === 'c1' || f === 'c2' || f === 'fs') item[f] = v === '' ? '' : Number(v); }
   patch(key, [item], ((META[key] || {}).heads || {})[f] || '変更');
 });
@@ -3426,6 +3863,9 @@ document.addEventListener('submit', function(e){
     editCfg(mk, function(c){ c.custom.push({ id:xid, label:xn, type:xt, list:[] }); c.order = c.order.concat(['x:' + xid]); });
     toast('「' + xn + '」の項目を足しました。表のいちばん右にあります');
     if(xt === 'choice') openChoiceEdit(mk, 'x:' + xid);
+  } else if(kind === 'tabNew'){
+    var tn = val('tabNewName'), ty = S.modal.pick || 'info', smp = (f.querySelector('input[name="init"]:checked') || {}).value !== 'empty';
+    var np = tabAdd(ty, tn, smp); S.modal = null; toast('「' + (tn || PGT[ty].name) + '」のページを作りました'); if(np) ACT.cpOpen(np);
   } else if(kind === 'chAdd'){
     var cn = val('chNew'); if(!cn) return; chSync(); S.modal.items.push({ o:'', v:cn }); render();
     var cx = document.getElementById('chNew'); if(cx){ cx.value = ''; cx.focus({ preventScroll:true }); }
